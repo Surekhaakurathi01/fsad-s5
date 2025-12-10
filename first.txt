@@ -1,1 +1,38 @@
-welcome to fsad,git demostration
+welcome to fsad,git demonstration
+
+master--fsad
+new branch--fend:
+
+git init
+git add .
+git commit -m " "
+git url
+git push -u origin branch
+
+new branch--bend:
+
+git init
+git add .
+git commit -m " "
+git url
+git push -u origin branch
+
+
+git merge
+--------------
+git checkout main
+git merge feature1 -m "merge frontend branch"
+
+
+git branch branchname
+git branch
+git checkout branchname
+git add branchname/
+git commit -m " backend implementation"
+git push -u origin backend
+
+git checkout master
+git merge frontend -m "i want to merge frontendbrach"
+git status
+git merge backend -m "i want to merge backend"
+
